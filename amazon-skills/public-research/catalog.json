@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "count": 12,
+  "count": 14,
   "skills": [
     {
       "name": "sealeap-amazon-fba-reimbursement-audit",
@@ -85,6 +85,20 @@
       "description": "用实时工具发现核验 Amazon Ads MCP Lite 能力，规划只读广告报表或 AMC 查询并校验粒度、归因和汇总。用于广告 Agent 接入验收、MCP 动态工具或 AMC Expert 查询审查；不把 Ads 连接当卖家库存利润通道，也不凭生成 SQL 自动改广告。",
       "path": "sealeap-amazon-ads-mcp-analytics/SKILL.md",
       "verified_at": "2026-10-16"
+    },
+    {
+      "name": "sealeap-amazon-catalog-contribution-audit",
+      "title": "Amazon 目录字段贡献与控制权争议核查",
+      "description": "对齐 Amazon SC 与 VC 的标题、Style 等字段提交回执、目录值与买家页，定位品牌贡献冲突，整理支持工单。",
+      "path": "sealeap-amazon-catalog-contribution-audit/SKILL.md",
+      "verified_at": "2026-12-06"
+    },
+    {
+      "name": "sealeap-amazon-postal-delivery-coverage",
+      "title": "Amazon 按邮区核验配送承诺覆盖",
+      "description": "按固定邮区、报价和会员条件抽查 Amazon 前台配送承诺，对照 FBA 分仓和库存判断区域履约差异。",
+      "path": "sealeap-amazon-postal-delivery-coverage/SKILL.md",
+      "verified_at": "2026-12-06"
     }
   ]
 }

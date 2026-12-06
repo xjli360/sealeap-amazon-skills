@@ -5,6 +5,8 @@ description: "Reposition mature commodity products into differentiated bulk, kit
 
 # Amazon 成熟产能组合重定位
 
+处理「实体捆绑的逐 ASIN 通知期限」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
+
 ## 目标
 
 利用成熟供应链的小批量与成本优势，通过真实场景、数量和组合设计提高价值，而不是简单加量卷规格。

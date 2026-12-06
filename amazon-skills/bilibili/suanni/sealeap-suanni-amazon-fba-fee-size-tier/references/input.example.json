@@ -1,0 +1,20 @@
+[
+  {
+    "sku": "SYN-1",
+    "market": "US",
+    "currency": "USD",
+    "old_rate_version": "synthetic-old",
+    "new_rate_version": "synthetic-new",
+    "net_revenue": "30",
+    "other_variable_cost": "18",
+    "ad_sales_basis": "30",
+    "old_fees": {
+      "fulfillment": "5",
+      "storage_allocated": "1"
+    },
+    "new_fees": {
+      "fulfillment": "5.50",
+      "storage_allocated": "1.30"
+    }
+  }
+]

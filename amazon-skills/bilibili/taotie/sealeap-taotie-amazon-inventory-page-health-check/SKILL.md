@@ -5,6 +5,8 @@ description: "Run a health check on the Manage Inventory page: triage inactive a
 
 # Amazon 库存页体检：可售状态与属性完整度
 
+处理「按库位与调拨事件核对跨仓库存」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
+
 ## 目标
 
 Run a health check on the Manage Inventory page: triage inactive and search-suppressed listings, read available, inbound, unfulfillable and reserved quantities with their reasons, audit estimated fees against own measurements, complete missing attributes flagged by the listing quality dashboard, and review merchant-fulfilled handling-time settings.

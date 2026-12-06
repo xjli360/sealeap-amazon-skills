@@ -5,6 +5,8 @@ description: "Screen product ideas for the US marketplace with an exclusion list
 
 # Amazon 选品排除清单与差评改良验证
 
+处理「把负面评论分派到工程、选型说明或履约」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
+
 ## 目标
 
 Screen product ideas for the US marketplace with an exclusion list—too cheap, trend-driven, seasonal, restricted—then mine competitor listings and low-star reviews for fixable defects, and confirm that an existing audience is already buying before committing to a supplier.

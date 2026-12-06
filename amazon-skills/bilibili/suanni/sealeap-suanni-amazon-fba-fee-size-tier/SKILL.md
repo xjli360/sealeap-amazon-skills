@@ -5,6 +5,8 @@ description: "Classify a product into its Amazon FBA size tier from verified pac
 
 # Amazon FBA 配送费与尺寸分段测算
 
+处理「2027 美国和英国 FBA 的费率分期与 SKU 重算」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
+
 ## 目标
 
 Classify a product into its Amazon FBA size tier from verified packaged dimensions and weight, compute the fulfilment fee from the current marketplace rate card, and flag packaging changes that would push the unit into a costlier tier.
@@ -32,10 +34,9 @@ Classify a product into its Amazon FBA size tier from verified packaged dimensio
 
 ## 开始前要拿到
 
-- 目标 marketplace、类目、价格带、上架时间与运营模式
-- 候选品与同购买意图可比样本的销量、评论、价格和上架时间
-- 关键词需求、历史趋势、广告依赖、同款密度和品牌集中度
-- 采购、头程、平台费、退货、仓储、交期和合规/IP 基础信息
+- 站点、费卡版本、生效日及计费事件
+- 实测包装长宽高、单位、单件重及尺寸档
+- 售价、商品类型与适用费用或豁免，费用预览或实扣账单
 
 缺失项必须标为 `NEEDS_EVIDENCE`；不得猜数字、补属性或把不同站点、ASIN、变体、币种和时间窗混在一起。
 
@@ -44,7 +45,7 @@ Classify a product into its Amazon FBA size tier from verified packaged dimensio
 先读取 [references/playbook.md](references/playbook.md)，确认该方法适用于当前对象。按以下顺序执行：
 
 1. 先确认站点与当前生效的 FBA 费率表版本，并判断产品适用哪一张费率表（普通品、服装类、危险品各有各的表）；类别依据产品事实与后台分类结果，不凭印象。
-2. 用实测的包装后尺寸与重量（不是供应商报的裸品数据）换算成站点单位；按当前费率表的体积重公式算出体积重，与实重取较大值作为计费重量，并记录本品是实重货还是体积货。
+2. 用实测的包装后尺寸与重量（不是供应商报的裸品数据）换算成站点单位；按站点、尺寸档和商品类目核表中指定的计费重。美国小标准件按单件包装实重；仅在该档规则要求时比较包装实重与尺寸重并取较大值。记录除数、取整及豁免。
 3. 按最长边、次长边、最短边与计费重量逐条对照当前尺寸分段的上限，全部满足才归入该档；任一维度超限即落到下一档，并记录触发越级的是哪一个维度。
 4. 在对应分段内按费率表的重量档位向上取整，基础费加超出部分的递增费得到配送费；再与后台费用预览或收入计算器交叉核对，不一致时以官方数值为准并查找原因（单位换算、取整、费率版本）。
 5. 做包装敏感性分析：把每个维度各加减少量，看是否跨越分段边界，标出离越级还剩多少余量，把余量写进给供应商和包装设计的规格要求。
@@ -68,3 +69,7 @@ Classify a product into its Amazon FBA size tier from verified packaged dimensio
 ## 2026-10-16 专项更新
 
 处理旺季履约费与附加费时，先读 [当前专项规则与执行检查](references/update-20261016.md)。其中的未来开放日期和待复核项不能当作当前账户已可用。
+
+## 离线计算
+
+在 Skill 目录运行 `python3 scripts/fee_scenarios.py references/input.example.json`。使用[输入字段与样例](references/calculation.md)替换为自己的脱敏数据。

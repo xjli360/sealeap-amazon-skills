@@ -5,6 +5,8 @@ description: "Reverse-look-up the keyword footprints of top competing ASINs, sco
 
 # Amazon 竞品关键词反查与错位竞争词策略
 
+处理「按关键词集中度审核拆组预算」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
+
 ## 目标
 
 Reverse-look-up the keyword footprints of top competing ASINs, score each term by relevance weight and rank stability, monitor competitor and own keyword ranks over several days, and build a staged keyword plan that first targets terms where competitors rank weakly but conversion is acceptable, before escalating to head terms.

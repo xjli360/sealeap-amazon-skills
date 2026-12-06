@@ -5,6 +5,8 @@ description: Triage loss of the Amazon Featured Offer by checking account health
 
 # Amazon Featured Offer 丢失排查
 
+处理「外部参考价低于站内履约成本时的报价判断」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
+
 ## 目标
 
 用证据区分账户绩效、价格、Offer、商品信息、库存配送和第三方问题，选择可持续恢复路径。

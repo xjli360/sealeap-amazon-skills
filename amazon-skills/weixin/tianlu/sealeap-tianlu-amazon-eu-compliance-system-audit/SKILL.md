@@ -5,6 +5,8 @@ description: "Audit the account's actual EU-marketplace footprint against the cu
 
 # Amazon 欧洲合规体系核对
 
+处理「GPSR 核准、前台可售与货件资格三方验收」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
+
 ## 目标
 
 Audit the account's actual EU-marketplace footprint against the current official text for each relevant regulatory category (customs/low-value-parcel duty, VAT/OSS-IOSS registration, packaging EPR, product-safety disclosure, and platform data-reporting rules), confirming scope, effective date, and which of the account's own entities, products, and stock locations are affected before treating any rule as settled. Also runs an internal consistency check across order, payment, goods-movement, and invoice records plus entity-name matching across VAT, business, and packaging registrations.

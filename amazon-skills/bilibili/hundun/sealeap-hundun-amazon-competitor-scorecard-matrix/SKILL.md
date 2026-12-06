@@ -5,6 +5,8 @@ description: "Build a multi-dimension scorecard from the current top-ranked list
 
 # Amazon 竞品多维度选品评分表
 
+处理「按购买用途重选直接竞品」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
+
 ## 目标
 
 Build a multi-dimension scorecard from the current top-ranked listings in a target category, covering image and variant coverage, review sentiment gaps, category-specific packaging or authenticity weight, ad presence, organic-traffic share, landed cost and margin, and price-history-flagged promotion-inflated volume, to score candidate products instead of copying the single best-looking listing.

@@ -5,6 +5,8 @@ description: "Turn a product candidate into unit economics: pull sourcing quotes
 
 # Amazon 选品单位经济与广告承受力测算
 
+处理「2027 美国和英国 FBA 的费率分期与 SKU 重算」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
+
 ## 目标
 
 Turn a product candidate into unit economics: pull sourcing quotes by feature configuration, set the target price from the market band and coupon practice, run a profit calculator with an explicit ad-cost assumption, then convert the per-unit ad budget into affordable clicks and the conversion rate required at an estimated CPC to decide whether the launch is fundable.

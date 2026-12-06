@@ -1,0 +1,92 @@
+{
+  "market": "US",
+  "asin": "SYN-1",
+  "offer": "Seller-A/FBA",
+  "membership": "standard",
+  "quantity": 1,
+  "slow_after_days": 4,
+  "before": [
+    {
+      "market": "US",
+      "asin": "SYN-1",
+      "offer": "Seller-A/FBA",
+      "membership": "standard",
+      "quantity": 1,
+      "postal": "area-A",
+      "observed_local": "2026-12-01T10:00:00-05:00",
+      "status": "promised",
+      "earliest": "2026-12-03",
+      "latest": "2026-12-05"
+    },
+    {
+      "market": "US",
+      "asin": "SYN-1",
+      "offer": "Seller-A/FBA",
+      "membership": "standard",
+      "quantity": 1,
+      "postal": "area-B",
+      "observed_local": "2026-12-01T10:00:00-05:00",
+      "status": "promised",
+      "earliest": "2026-12-03",
+      "latest": "2026-12-04"
+    }
+  ],
+  "after": [
+    {
+      "market": "US",
+      "asin": "SYN-1",
+      "offer": "Seller-A/FBA",
+      "membership": "standard",
+      "quantity": 1,
+      "postal": "area-A",
+      "observed_local": "2026-12-02T10:00:00-05:00",
+      "status": "promised",
+      "earliest": "2026-12-05",
+      "latest": "2026-12-08"
+    },
+    {
+      "market": "US",
+      "asin": "SYN-1",
+      "offer": "Seller-A/FBA",
+      "membership": "standard",
+      "quantity": 1,
+      "postal": "area-B",
+      "observed_local": "2026-12-02T10:00:00-05:00",
+      "status": "promised",
+      "earliest": "2026-12-07",
+      "latest": "2026-12-08"
+    },
+    {
+      "market": "US",
+      "asin": "SYN-1",
+      "offer": "Seller-A/FBA",
+      "membership": "standard",
+      "quantity": 1,
+      "postal": "area-C",
+      "observed_local": "2026-12-02T10:00:00-05:00",
+      "status": "unknown"
+    },
+    {
+      "market": "US",
+      "asin": "SYN-1",
+      "offer": "Seller-A/FBA",
+      "membership": "standard",
+      "quantity": 1,
+      "postal": "area-D",
+      "observed_local": "2026-12-02T10:00:00-05:00",
+      "status": "unavailable"
+    },
+    {
+      "market": "US",
+      "asin": "SYN-1",
+      "offer": "Seller-B/FBM",
+      "membership": "standard",
+      "quantity": 1,
+      "postal": "area-E",
+      "observed_local": "2026-12-02T10:00:00-05:00",
+      "status": "promised",
+      "earliest": "2026-12-04",
+      "latest": "2026-12-05"
+    }
+  ]
+}

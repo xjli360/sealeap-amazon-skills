@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon 目录字段贡献与控制权争议核查"
+  short_description: "对照卖家和供应商的字段提交记录，定位目录展示冲突并整理支持材料"
+  default_prompt: "使用 $sealeap-amazon-catalog-contribution-audit，根据我提供的脱敏数据完成Amazon 目录字段贡献与控制权争议核查，给出逐项依据及未决差异。"

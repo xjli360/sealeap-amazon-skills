@@ -5,6 +5,8 @@ description: "Decide when a full return, partial refund, returnless resolution, 
 
 # Amazon 部分退款决策
 
+处理「美国自配送退货的七日起限与标签核验」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
+
 ## 目标
 
 先确认订单类型和当前可用方案，再比较客户结果、逆向物流、残值、欺诈风险与合规成本，形成有阈值的退款决策。
@@ -58,4 +60,3 @@ description: "Decide when a full return, partial refund, returnless resolution, 
 - 数据范围、采集时间、定义、证据状态、限制和待批准动作
 
 详细台账与质量门见 [references/playbook.md](references/playbook.md)。
-

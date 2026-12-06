@@ -5,6 +5,8 @@ description: Diagnose why an Amazon keyword converts poorly at top of search but
 
 # Amazon 广告位转化差异诊断
 
+处理「分解广告位结构与位置内部的转化变化」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
+
 ## 目标
 
 识别同一查询在不同广告位的转化差异，用有效竞价和单变量实验找到利润更好的流量环境。

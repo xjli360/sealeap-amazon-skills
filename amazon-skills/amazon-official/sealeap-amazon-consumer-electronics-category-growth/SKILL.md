@@ -5,6 +5,8 @@ description: Research and plan Amazon consumer-electronics category growth acros
 
 # Amazon 消费电子品类增长
 
+处理「把包装内附属物纳入危险品资料核对」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
+
 ## 目标
 
 把手册的趋势、选品和运营方案转成“先验证、再投入”的类目决策：任何候选都必须同时通过需求、产品事实、法规/认证、兼容/安全、利润、供应链和生命周期广告闸门。
