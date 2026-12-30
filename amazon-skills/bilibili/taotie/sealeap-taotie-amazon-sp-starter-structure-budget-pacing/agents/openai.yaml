@@ -1,4 +1,4 @@
 interface:
   display_name: "Amazon SP 广告起步结构与预算节奏校准"
-  short_description: "Amazon SP 广告起步结构与预算节奏校准：证据化诊断、方案与单变量验证"
-  default_prompt: "Use $sealeap-taotie-amazon-sp-starter-structure-budget-pacing to diagnose this Amazon task and return an evidence-gated plan."
+  short_description: "检查新品广告的预算耗尽时段，按新增留存订单判断加预算是否合算"
+  default_prompt: "使用 $sealeap-taotie-amazon-sp-starter-structure-budget-pacing 拆解提前耗尽预算的词，并算出新增预算至少需要多少留存订单。"

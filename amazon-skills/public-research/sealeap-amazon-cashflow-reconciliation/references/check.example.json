@@ -1,0 +1,56 @@
+{
+  "currency": "USD",
+  "scope": "shop-demo-2026Q4",
+  "profit": "10",
+  "non_cash": "0",
+  "other_operating": "0",
+  "other_cash": "0",
+  "balances": {
+    "receivable": {
+      "start": 5,
+      "end": 9
+    },
+    "inventory": {
+      "start": 20,
+      "end": 35
+    },
+    "payable": {
+      "start": 6,
+      "end": 8
+    },
+    "bank": {
+      "start": 100,
+      "end": 91
+    }
+  },
+  "events": [
+    {
+      "event": "entry-1",
+      "ledger": "receivable",
+      "delta": 4,
+      "currency": "USD",
+      "scope": "shop-demo-2026Q4"
+    },
+    {
+      "event": "entry-2",
+      "ledger": "inventory",
+      "delta": 15,
+      "currency": "USD",
+      "scope": "shop-demo-2026Q4"
+    },
+    {
+      "event": "entry-3",
+      "ledger": "payable",
+      "delta": 2,
+      "currency": "USD",
+      "scope": "shop-demo-2026Q4"
+    },
+    {
+      "event": "entry-4",
+      "ledger": "bank",
+      "delta": -9,
+      "currency": "USD",
+      "scope": "shop-demo-2026Q4"
+    }
+  ]
+}

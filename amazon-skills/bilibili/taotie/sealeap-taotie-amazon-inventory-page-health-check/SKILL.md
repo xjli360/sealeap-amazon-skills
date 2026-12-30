@@ -23,6 +23,10 @@ Run a health check on the Manage Inventory page: triage inactive and search-supp
 - 面板内的浏览量与销售额统计可能滞后或为空，不用它替代业务报告。
 - B2B 定价与品牌健康度功能的可用性因账户而异，缺失时记录 NEEDS_EVIDENCE，不猜测。
 
+## 对应情景
+
+处理**共享库存池的跨国分配与重复承诺 / 未来 42 天低库存提示的四路排查**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
 ## 先判断任务模式
 
 1. **诊断**：读取现状、证据和缺口，不生成线上写入动作。

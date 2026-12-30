@@ -15,6 +15,10 @@ description: "Assess whether an Amazon catalog offer has genuine business-buyer 
 - 形成有证据、可审批、可回退的计划或单变量实验。
 - 判断信息不足时应继续验证、暂停还是保持 `HOLD`。
 
+## 对应情景
+
+处理**美国数量折扣扩围与阶梯利润**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
 ## 开始前要拿到
 
 - 站点、ASIN、product type、当前 B2C 销售与贡献毛利。
@@ -57,4 +61,3 @@ description: "Assess whether an Amazon catalog offer has genuine business-buyer 
 结尾列出站点、数据窗口、口径、证据、关键假设、缺口、风险、下一步和所有待批准动作。证据不足时写 `HOLD`，不得包装成可直接执行。
 
 执行表、指标和质量检查见 [references/playbook.md](references/playbook.md)。
-

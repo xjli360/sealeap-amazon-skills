@@ -1,0 +1,16 @@
+{
+  "currency": "USD",
+  "scope": "demo-adgroup-term-28d",
+  "target_acos": "0.20",
+  "mature": true,
+  "comparable": true,
+  "clicks": 100,
+  "ad_sales": 150,
+  "pre_ad_contribution": 48,
+  "spend": 35,
+  "base_bid": "0.80",
+  "confirmed_factors": [
+    "1.5",
+    "2"
+  ]
+}

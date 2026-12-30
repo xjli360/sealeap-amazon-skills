@@ -1,0 +1,29 @@
+{
+  "scope": "demo-region-account-SB-USD",
+  "aliases": [
+    {
+      "scope": "demo-region-account-SB-USD",
+      "old": "0000000000042",
+      "new": "900000000000000042",
+      "verified": true
+    }
+  ],
+  "snapshots": [
+    {
+      "scope": "demo-region-account-SB-USD",
+      "campaign": "0000000000042",
+      "event": "e0",
+      "revision": 0,
+      "grain": "day-01/mobile",
+      "spend": 100
+    },
+    {
+      "scope": "demo-region-account-SB-USD",
+      "campaign": "900000000000000042",
+      "event": "e1",
+      "revision": 1,
+      "grain": "day-01/mobile",
+      "spend": 100
+    }
+  ]
+}

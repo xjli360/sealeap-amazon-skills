@@ -9,6 +9,10 @@ description: "Use AI to classify and deduplicate Amazon keyword candidates while
 
 让人工先锁定产品事实、核心购买任务和竞品边界，再由 AI 批量分类去重，最终用一方搜索词和受控广告验证。
 
+## 对应情景
+
+处理**按独立商品家族重算关键词覆盖**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
 ## 何时使用
 
 - 关键词候选数太多、人工整理缓慢
@@ -59,4 +63,3 @@ description: "Use AI to classify and deduplicate Amazon keyword candidates while
 - 数据范围、采集时间、定义、证据状态、限制和待批准动作
 
 详细台账与质量门见 [references/playbook.md](references/playbook.md)。
-

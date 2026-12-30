@@ -50,7 +50,7 @@ python3 sealeap-athena-find-skills/scripts/find_skills.py '$sealeap-athena-temu-
 | [商品知识产权与受限品初筛](sealeap-athena-ip-compliance-screen/SKILL.md) | 7 | 版权、商标、外观、技术专利、诉讼和受限品分模式；所有结论仅初筛。 |
 | [商品视觉分析与图片创作](sealeap-athena-commerce-visual-design/SKILL.md) | 8 | 分析与生成分模式；保留产品事实、素材权利、生成工具能力和调用费用边界。 |
 | [电商文案与标题质检](sealeap-athena-commerce-copywriting/SKILL.md) | 2 | 通用草稿与 Amazon 标题核验分模式；保留平台语言、产品事实和规则。 |
-| [商品视频素材、生成与核验](sealeap-athena-commerce-product-video/SKILL.md) | 3 | 授权素材获取、分镜与生成分模式；保留下载权利、模型限制和费用范围。 |
+| [商品视频素材、生成与核验](sealeap-athena-commerce-product-video/SKILL.md) | 3 | 分开核验素材授权、分镜生成、费用和 Amazon 视频审核后的实际子体展示。 |
 | [Walmart/Ozon 等平台商品研究](sealeap-athena-marketplace-research/SKILL.md) | 26 | 只合并研究入口；Walmart、Ozon、Etsy、eBay、Shopify 与 Mercado Libre 各用独立参考，禁止跨平台替代字段与混算指标。 |
 | [公开搜索、热点与需求趋势](sealeap-athena-web-demand-research/SKILL.md) | 4 | 检索、搜索兴趣和 AI 回答观察按证据类型区分，保留时间与来源。 |
 | [ERP 经营数据核对](sealeap-athena-erp-operating-data/SKILL.md) | 1 | 官方授权连接或用户导出；保留 ERP 指标与 Amazon 指标的区别。 |

@@ -1,0 +1,35 @@
+{
+  "currency": "JPY",
+  "destination": "JP",
+  "route_confirmed": true,
+  "eligible": true,
+  "contract_checked": true,
+  "same_unit": true,
+  "ownership_checked": true,
+  "exit_terms_checked": true,
+  "pilot_units": 10,
+  "upfront_per_unit": 620,
+  "nonrecoverable_fixed": 300,
+  "cash_limit": 7000,
+  "exit_loss_per_unit": 330,
+  "loss_limit": 3000,
+  "minimum_contribution": 120,
+  "ffo": {
+    "currency": "JPY",
+    "supply_price": 900,
+    "goods": 500,
+    "inbound": 120,
+    "fees": 30,
+    "ads": 0,
+    "returns": 50
+  },
+  "fba": {
+    "currency": "JPY",
+    "retail_net": 1600,
+    "goods": 500,
+    "inbound": 220,
+    "fees": 370,
+    "ads": 190,
+    "returns": 70
+  }
+}

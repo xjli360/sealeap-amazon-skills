@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "count": 14,
+  "count": 17,
   "skills": [
     {
       "name": "sealeap-amazon-fba-reimbursement-audit",
       "title": "FBA 赔偿与成本复核",
       "description": "核对 FBA 丢失或损坏事件、采购成本与已赔金额，生成证据缺口、成本差异和复核材料。用于少赔、库存缺陷、获物成本或赔偿记录对账；不处理买家退款，也不自动提交索赔。",
       "path": "sealeap-amazon-fba-reimbursement-audit/SKILL.md",
-      "verified_at": "2026-09-23"
+      "verified_at": "2026-12-29"
     },
     {
       "name": "sealeap-amazon-sp-offsite-diagnostics",
       "title": "SP 站内外流量诊断",
       "description": "诊断 Amazon Sponsored Products 在站内、站外媒体与创作者渠道的花费和转化变化。用于 Amazon and beyond、站外流量、SP ACOS 上升或站点投放范围核对；不把整体掉单自动归因于算法，也不替代创作者佣金测算。",
       "path": "sealeap-amazon-sp-offsite-diagnostics/SKILL.md",
-      "verified_at": "2026-09-23"
+      "verified_at": "2026-12-29"
     },
     {
       "name": "sealeap-amazon-prompts-ad-audit",
@@ -98,7 +98,28 @@
       "title": "Amazon 按邮区核验配送承诺覆盖",
       "description": "按固定邮区、报价和会员条件抽查 Amazon 前台配送承诺，对照 FBA 分仓和库存判断区域履约差异。",
       "path": "sealeap-amazon-postal-delivery-coverage/SKILL.md",
-      "verified_at": "2026-12-06"
+      "verified_at": "2026-12-29"
+    },
+    {
+      "name": "sealeap-amazon-us-ior-readiness",
+      "title": "美国进口商身份与申报回执核对",
+      "description": "核对美国进口 IOR 主体、ACE 身份声明、报关行资格和实际回执。用于发运前缺件、资质警告或拒收分流，输出逐票待办和报关行复核单。",
+      "path": "sealeap-amazon-us-ior-readiness/SKILL.md",
+      "verified_at": "2026-12-29"
+    },
+    {
+      "name": "sealeap-amazon-cashflow-reconciliation",
+      "title": "Amazon 利润、库存与银行回款核对",
+      "description": "把 Amazon 订单利润、平台应收、存货与应付变化对到银行实收。用于月报盈利但现金减少、跨月打款或采购占款，按主体和币种解释未对平差额。",
+      "path": "sealeap-amazon-cashflow-reconciliation/SKILL.md",
+      "verified_at": "2026-12-29"
+    },
+    {
+      "name": "sealeap-amazon-ffo-pilot",
+      "title": "Amazon FFO 源仓试销测算",
+      "description": "评估 Amazon FBA from Origin 试销资格、供货净贡献、退出损失及转常规 FBA 的条件。用于少量货测试新站点，按站点和合同拆解供货与零售两种收入。",
+      "path": "sealeap-amazon-ffo-pilot/SKILL.md",
+      "verified_at": "2026-12-29"
     }
   ]
 }

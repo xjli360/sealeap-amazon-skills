@@ -1,6 +1,6 @@
 ---
 name: sealeap-apollo-sorftime-product-variations
-description: "使用Sorftime数据查看 Amazon 父子变体的属性、价格、评分和销量分布。用于变体矩阵相关的 Amazon 数据查询、核验和分析。"
+description: "使用 Sorftime 核验 Amazon 父子变体、属性、价格与估算销量。用于按颜色和尺码查看结构、断码、缺失组合及未分配残差。"
 license: "MIT; see LICENSE and NOTICE"
 ---
 
@@ -11,6 +11,10 @@ license: "MIT; see LICENSE and NOTICE"
 ## 必要输入
 
 ASIN + 站点。补充统计窗口、输出数量和现有数据范围；不能由 ASIN 前缀推断站点。
+
+## 对应情景
+
+处理**按颜色和尺码复核变体销量结构**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
 
 ## 工作流
 

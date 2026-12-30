@@ -1,0 +1,4 @@
+interface:
+  display_name: "美国进口商身份与申报回执核对"
+  short_description: "核对美国进口商身份、报关责任与系统警告，整理发运前的核验清单"
+  default_prompt: "使用 $sealeap-amazon-us-ior-readiness 核对两票货的进口安排，把缺声明和收到警告分别列出。"

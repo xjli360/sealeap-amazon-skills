@@ -5,6 +5,12 @@ description: Research, diagnose, and draft Amazon Ads ASIN and category product-
 
 # Amazon Ads 商品投放 · ASIN/品类定向与关键词联动
 
+## 对应情景
+
+- **同父体商品定向的内部替代测算**　定向到同一商品家族时，把投放商品、命中目标和最终售出的子体分开。先比较父体总贡献减新增广告费，扣除同族转移的影响。主推子体变好但父体净差为负时暂停扩量。
+
+适用资料见[专项依据与限制](references/evidence-20261230.md)。
+
 ## 目标
 
 把商品投放从“找一批竞品 ASIN 去打”升级为一条可复核的流量设计链：先还原商品与消费者任务，再识别关键词覆盖不到的商品页、类目节点、互补/替代和自家详情页流量，形成候选池，最后用独立 Campaign/Ad Group 做单变量验证。

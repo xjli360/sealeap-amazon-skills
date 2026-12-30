@@ -15,6 +15,12 @@ description: "Operate Amazon Ads for a small-inventory portfolio around a profit
 - 在流量增大但转化下降时守住利润。
 - 决定 SKU 是放大、维持、降级还是停投。
 
+## 对应情景
+
+- **预算提前耗尽的增量贡献检验**　判断预算扩张看新增留存订单的广告前贡献减新增支出。先拆日间消耗、耗尽时段及晚间可用需求。成熟贡献为负时暂停，即使平均 ACOS 良好也不以全天跑满为目标。
+
+适用资料见[专项依据与限制](references/evidence-20261230.md)。
+
 ## 开始前要拿到
 
 - SKU 级售价、贡献毛利、库存和销售目标。

@@ -1,0 +1,9 @@
+{
+  "filing_date": "2027-01-07",
+  "ior": "foreign",
+  "ace": "warning",
+  "identity_evidence": true,
+  "authority_confirmed": true,
+  "rule_confirmed": false,
+  "validation": "specified_failure"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon 利润、库存与银行回款核对"
+  short_description: "对照订单、库存、应收和银行流水，找出利润与现金变化的差额"
+  default_prompt: "使用 $sealeap-amazon-cashflow-reconciliation 解释为什么本月利润为正、银行存款却下降，并列出无法核销的批次。"

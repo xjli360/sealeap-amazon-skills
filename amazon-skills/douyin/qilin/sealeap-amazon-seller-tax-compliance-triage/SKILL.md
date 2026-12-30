@@ -15,6 +15,10 @@ description: Prepare an evidence-based tax-compliance triage pack for Amazon cro
 - 比较不同出口监管方式的适用条件。
 - 多主体、多店铺、海外仓和退换货难以对账。
 
+## 对应情景
+
+处理**未经营站点的异地库存通知取证**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
 ## 开始前要拿到
 
 - 所有经营主体、税务居民地、店铺归属、银行和收款链路。

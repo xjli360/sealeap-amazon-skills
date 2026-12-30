@@ -15,6 +15,10 @@ description: Rebuild an unprofitable Amazon ad account by replacing head-term de
 - 关广告没单、开广告亏损。
 - 需要从现有账户迁移到新结构而不一次性断流。
 
+## 对应情景
+
+处理**节日投放的跨月退货与留存贡献**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
 ## 开始前要拿到
 
 - 完整搜索词和投放历史、否定词、广告位与预算。

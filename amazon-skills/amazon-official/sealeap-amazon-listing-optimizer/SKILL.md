@@ -5,6 +5,10 @@ description: Audit, diagnose, rewrite, creatively brief, test, and safely prepar
 
 # Amazon Listing Optimizer
 
+## 对应情景
+
+处理**移动或广告入口的详情内容差异复现**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
 ## 目标
 
 把 Listing 优化做成一条可复核的决策链：以当前官方规则和真实商品事实为闸门，用查询、点击、转化与售后证据定位问题，产出可直接审核的文案和创意 Brief，再通过受控实验验证。不要把“写得好看”或“塞入更多关键词”当成完成标准。

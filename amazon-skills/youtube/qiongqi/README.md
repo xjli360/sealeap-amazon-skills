@@ -6,7 +6,7 @@
 
 | Skill | 用途 |
 |---|---|
-| `sealeap-qiongqi-amazon-ppc-starting-bid-and-strategy` | 用目标 ACOS、售价与转化率推导起始竞价，按曝光与出单证据选竞价策略，并分四种情形小步调价。 |
+| `sealeap-qiongqi-amazon-ppc-starting-bid-and-strategy` | 按广告点击价值与订单贡献核算目标平均 CPC，区分动态竞价峰值和实际扣费。 |
 | `sealeap-qiongqi-amazon-campaign-profit-optimization` | 按自动、关键词、商品、排名、视频与展示型活动逐类做利润导向的例行优化，用收入/点击反推理想竞价。 |
 | `sealeap-qiongqi-amazon-search-term-report-pivot` | 下载 SP 搜索词报告，用数据透视按产品聚合搜索词，找出高价值目标与零转化浪费并转成否定与加投动作。 |
 | `sealeap-qiongqi-amazon-launch-keyword-intent-groups` | 为新品或重启产品从同类竞品反查关键词，筛出核心词并按购买意图分组，直接生成分组活动与否定清单。 |

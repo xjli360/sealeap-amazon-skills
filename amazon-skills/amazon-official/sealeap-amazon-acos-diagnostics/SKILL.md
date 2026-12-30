@@ -5,6 +5,12 @@ description: Diagnose Amazon Ads ACOS with reconciled CTR, CPC, CVR, AOV, ROAS, 
 
 # Amazon Ads ACOS 核心指标诊断
 
+## 对应情景
+
+- **按广告点击测算 CPC 和可叠加竞价**　广告点击成本诊断以成熟归因销售额除以同窗点击，再乘目标 ACOS，另核每次点击可用贡献。不以每会话件数替代广告订单转化。将竞价倍率上界和实际平均 CPC 分列。
+
+适用资料见[专项依据与限制](references/evidence-20261230.md)。
+
 ## 目标
 
 把“ACOS 高不高”改写成一条可复核的问题链：先确认策略目标和经济性，再统一数据口径，重算 ACOS 及其驱动项，定位 CPC、CVR、客单价或流量结构断点，最后只提出一个可归因的实验。

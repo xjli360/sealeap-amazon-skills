@@ -1,13 +1,13 @@
 ---
 name: sealeap-qiongqi-amazon-ppc-starting-bid-and-strategy
-description: "Derive a starting bid for Amazon Sponsored Products targets from target ACOS, selling price, and unit-session conversion rate, choose a bidding strategy by evidence, and adjust bids and placement modifiers across four performance scenarios. Use for 起始竞价怎么定、建议竞价能不能用、动态竞价选哪种、没曝光怎么办、有点击没转化、广告位加价. Do not use to push bulk bid changes to live campaigns without an approved change table."
+description: "为 Amazon SP 估算目标平均 CPC、贡献限制与单次竞价上界。用于起始竞价、广告位加成及动态策略判断，区分付费点击与店铺会话，按成熟数据诊断曝光与成交。"
 ---
 
 # Amazon PPC 起始竞价与竞价策略选择
 
 ## 目标
 
-Derive a starting bid for Amazon Sponsored Products targets from target ACOS, selling price, and unit-session conversion rate, choose a bidding strategy by evidence, and adjust bids and placement modifiers across four performance scenarios.
+为 Amazon SP 估算目标平均 CPC、贡献限制与单次竞价上界。用于起始竞价、广告位加成及动态策略判断，区分付费点击与店铺会话，按成熟数据诊断曝光与成交。
 
 ## 不可妥协的边界
 
@@ -16,10 +16,14 @@ Derive a starting bid for Amazon Sponsored Products targets from target ACOS, se
 - 默认只读诊断和草案；任何广告、Listing、库存、促销或外部系统写操作都需逐项展示并取得明确批准。
 - 一次实验只改变一个主要变量，并记录基线、样本、成功、停止和回退条件。
 - 不得复制来源材料或竞品表达；输出必须按当前任务重新组织并可由现有证据支撑。
-- 起始竞价公式假设广告流量的转化率与整体流量一致，新品或促销期该假设可能不成立，需用广告报表的实际转化率复核。
+- 只有成熟、同粒度的广告订单与点击才可计算广告订单转化率。每会话件数、销售额每点击和订单转化率分别报告。
 - 『建议竞价与最优竞价关系松散』『无曝光可能是平台判定相关性不足或产品太新』是来源观点，属待验证假设；先排除预算耗尽、库存、Listing 可售状态等硬原因。
-- 动态『提高和降低』允许平台把竞价上调到原值的一倍以上（以当前平台规则为准），费用可能超出预期；使用时设日预算上限与观察期，找到可用竞价后回切只降低。
+- 先核实当前允许的上调幅度和可同时适用的修正项。未核实的倍率不参与竞价上界测算。
 - 来源举例的 ACOS 数值、调价幅度与广告位加成比例均为经验值，一律以当前账户盈亏平衡 ACOS 与样本量校准，不作为固定阈值。
+
+## 对应情景
+
+处理**按广告点击测算 CPC 和可叠加竞价**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
 
 ## 先判断任务模式
 
@@ -43,12 +47,12 @@ Derive a starting bid for Amazon Sponsored Products targets from target ACOS, se
 
 先读取 [references/playbook.md](references/playbook.md)，确认该方法适用于当前对象。按以下顺序执行：
 
-1. 先取三项一方数据：本 ASIN 的目标 ACOS（用当前毛利与盈亏平衡 ACOS 校准）、买家实际支付的成交价、Business Report 里的 Unit Session Percentage；缺任一项标 NEEDS_EVIDENCE，不用控制台建议竞价或默认值顶替。
-2. 用『目标 ACOS × 售价 × 转化率』算出起始竞价，再与控制台建议竞价区间对照：建议区间只反映类目竞争度，不当作最优值；起始值以自算结果为准并记录所用假设。
-3. 按证据选竞价策略：默认动态『只降低』；新目标拿不到曝光且不知合理出价时短期用『提高和降低』，找到可用竞价后切回只降低；仅在确认要抢占高竞争词排名且预算可承受时用固定竞价。竞价只决定能否进入竞拍，不等于实际 CPC。
-4. 上线后先看首轮结果二分：几乎无单说明竞价偏低；出单很快但日预算早早耗尽时，若 ACOS 在目标内直接加预算，否则视为竞价偏高小幅下调。
-5. 积累样本后按四种情形分流：ACOS 高于目标→先判断搜索词与产品相关性（不相关否定、部分相关小幅降价、高度相关先查 Listing 与价格）；ACOS 明显低于目标→小幅加价放量；无曝光→先加价，仍无曝光则把该词拆成独立活动，排除同组大词吃掉曝光；有点击无转化→用平均转化率折算『预期出一单所需点击数』，样本已够则降价或否定。
-6. 打开活动的 Placements 页按搜索顶部/搜索其余位置/商品页面对比 ACOS 与转化率，只给表现最好的位置小幅加成；需要冲排名的活动才单独抬高搜索顶部加成，并设停止线。
+1. 锁定广告目标及归因截止，取有效付费点击、归因销售额与同批广告前贡献。业务报告每会话件数只作背景。
+2. 用目标 ACOS × 归因销售额 ÷ 点击估算目标平均 CPC，再与每次点击可承受贡献比较。没有成熟有效样本时只给区间及试验成本。
+3. 核实际可用的固定或动态策略，逐一计算各位置允许叠加的上调上界。将可承受平均 CPC、提交的基础竞价、单次最高竞价与实际扣费分列。
+4. 曝光不足时先查可售、资格、匹配与预算。曝光正常而无单时检查搜索意图、页面承接、归因滞后与样本量，不能从无单直接推导出价偏低。
+5. ACOS 超标先查贡献和无关流量，低于目标时先核增量贡献及供货能力。预算提前耗尽也需比较新增留存贡献和额外费用。
+6. 按广告位对照点击和订单的成熟表现，不直接把高转化归因于位置。仅在证据支持且峰值可承受时设计单变量加价试验。
 7. 每次调价用小步幅度（以当前账户 CPC 波动与样本量校准），记录对象、旧值、新值、样本量与观察窗口，输出待批准变更表；获批后执行并回读实际 CPC 与曝光变化，再决定下一轮。
 
 最后做数据充分性检查，并把结论分成 `FACT / ESTIMATE / HYPOTHESIS / UNKNOWN`。若关键证据不足，状态写 `HOLD`。

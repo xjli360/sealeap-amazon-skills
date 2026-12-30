@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon FFO 源仓试销测算"
+  short_description: "按供货协议对照自营履约的利润和现金风险，确定批次与退出条件"
+  default_prompt: "使用 $sealeap-amazon-ffo-pilot 比较试销一批货与常规自营的资金占用和最差损失。"

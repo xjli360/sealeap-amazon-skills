@@ -15,6 +15,14 @@ description: "Audit Amazon product images against current marketplace and catego
 - 形成有证据、可审批、可回退的计划或单变量实验。
 - 判断信息不足时应继续验证、暂停还是保持 `HOLD`。
 
+## 对应情景
+
+处理**上传时自动修图后的实物复检**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
+- **移动或广告入口的详情内容差异复现**　核首图之前先复现同一子体在移动入口、完整详情页与展开后的展示。只有某一入口折叠五点或 A+ 时，标记展示差异。核实首图是否传达真实件数，不按未证实的版式猜测改图。
+
+相关核查范围也列在[专项依据](references/operations-20261230.md)中。
+
 ## 开始前要拿到
 
 - 站点、ASIN、product type、品牌角色和全部图片原文件。
@@ -57,4 +65,3 @@ description: "Audit Amazon product images against current marketplace and catego
 结尾列出站点、数据窗口、口径、证据、关键假设、缺口、风险、下一步和所有待批准动作。证据不足时写 `HOLD`，不得包装成可直接执行。
 
 执行表、指标和质量检查见 [references/playbook.md](references/playbook.md)。
-

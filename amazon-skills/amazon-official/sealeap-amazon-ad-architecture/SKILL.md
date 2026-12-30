@@ -19,6 +19,12 @@ description: "Build and diagnose a profit-aware Amazon advertising architecture 
 
 阅读 [references/source-and-guardrails.md](references/source-and-guardrails.md) 获取 PPTX 页码映射、案例口径与限制。
 
+## 对应情景
+
+- **低展示份额盈利词的丢量定位**　账户级搜索词展示份额不能按活动求和。先将花费与归因订单合到相同词和日期，再区分预算耗尽、资格与竞争。份额偏小但预算未用完时，先核投放资格和匹配。
+
+适用资料见[专项依据与限制](references/evidence-20261230.md)。
+
 ## 工作流
 
 ### 1. 固定对象和目标

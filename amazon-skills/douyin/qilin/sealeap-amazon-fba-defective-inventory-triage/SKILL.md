@@ -15,6 +15,10 @@ description: Triage Amazon FBA inventory that unexpectedly becomes defective or 
 - 合规审核通过但库存状态未恢复。
 - 客服只给模板回复或自动移除临近。
 
+## 对应情景
+
+处理**退货评级条件与净回收比较**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
 ## 开始前要拿到
 
 - 站点、ASIN、SKU、FNSKU、货件、FC、数量和首次异常时间。

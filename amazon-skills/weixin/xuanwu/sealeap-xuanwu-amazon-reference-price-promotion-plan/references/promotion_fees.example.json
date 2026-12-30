@@ -1,0 +1,25 @@
+{
+  "market": "US",
+  "kind": "buy_get",
+  "currency": "USD",
+  "promotion": "pair-1",
+  "terms_confirmed": true,
+  "lines": [
+    {
+      "line": "1",
+      "promotion": "pair-1",
+      "day": "2027-01-22",
+      "currency": "USD",
+      "ran": true,
+      "eligible_sales": "60000"
+    },
+    {
+      "line": "2",
+      "promotion": "pair-1",
+      "day": "2027-02-05",
+      "currency": "USD",
+      "ran": true,
+      "eligible_sales": "60000"
+    }
+  ]
+}

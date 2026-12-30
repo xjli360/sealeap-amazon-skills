@@ -1,0 +1,9 @@
+{
+  "currency": "CNY",
+  "mature": true,
+  "comparable": true,
+  "base_spend": 100,
+  "test_spend": 130,
+  "extra_retained_orders": 2,
+  "unit_pre_ad_contribution": 12
+}

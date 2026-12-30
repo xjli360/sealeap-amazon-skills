@@ -15,6 +15,12 @@ description: Design a policy-compliant Amazon review acquisition plan for high-t
 - 评估 Vine 成本与库存投入。
 - 服务商提出付费测评、种子链接、跨站同步或僵尸链接。
 
+## 对应情景
+
+处理**美国 Review Requests 资格与点击成本核账**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
+查看[早期公告沿革](references/update-20261016.md)时以本次核对为准。
+
 ## 开始前要拿到
 
 - 站点、品牌与 ASIN 的 Vine 或其他官方项目资格。
@@ -75,4 +81,4 @@ description: Design a policy-compliant Amazon review acquisition plan for high-t
 
 ## 2026-10-16 专项更新
 
-处理Review Requests 广告准备时，先读 [当前专项规则与执行检查](references/update-20261016.md)。其中的未来开放日期和待复核项不能当作当前账户已可用。
+美国站 Review Requests 已公开测试。先核账号和单品资格，再按提交评分或评价的点击核费，不能承诺公开评价数量。

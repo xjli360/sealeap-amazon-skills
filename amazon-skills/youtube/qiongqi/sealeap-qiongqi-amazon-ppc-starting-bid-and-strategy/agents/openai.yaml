@@ -1,4 +1,4 @@
 interface:
   display_name: "Amazon PPC 起始竞价与竞价策略选择"
-  short_description: "Amazon PPC 起始竞价与竞价策略选择：证据化诊断、方案与单变量验证"
-  default_prompt: "Use $sealeap-qiongqi-amazon-ppc-starting-bid-and-strategy to diagnose this Amazon task and return an evidence-gated plan."
+  short_description: "按广告点击价值和可承受贡献测算平均 CPC，核对实际竞价峰值"
+  default_prompt: "使用 $sealeap-qiongqi-amazon-ppc-starting-bid-and-strategy 区分目标平均 CPC 与最高竞价，检查现有加成是否超出承受范围。"

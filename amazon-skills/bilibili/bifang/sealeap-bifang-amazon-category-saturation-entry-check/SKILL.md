@@ -21,6 +21,10 @@ Decide whether a small FBM or light-FBA seller should enter an Amazon sub-catego
 - 官方类目分析对未品牌备案卖家的可见范围随政策变化，第三方替代数据标为估算。
 - 来源提及的平台合规抽查与关联风险属于传闻，不据此做经营决定；只强调合规经营与不铺可能侵权的产品。
 
+## 对应情景
+
+处理**按历史证据辨别真正的新进入者**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
 ## 先判断任务模式
 
 1. **诊断**：读取现状、证据和缺口，不生成线上写入动作。

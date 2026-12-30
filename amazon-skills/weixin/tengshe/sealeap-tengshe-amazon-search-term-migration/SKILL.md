@@ -9,6 +9,12 @@ description: "Migrate proven Amazon customer search terms from broad, phrase, or
 
 区分后台关键词与买家实际搜索词，只把有重复相关和经济证据的查询迁入精准结构，并在否定原来源前检查增量与重叠。
 
+## 对应情景
+
+- **按广告点击测算 CPC 和可叠加竞价**　迁移到新目标时重新估计该目标每次点击的可承受成本。归因销售额除以对应点击后乘目标 ACOS，不能使用整体 Unit Session Percentage。未成熟时仅保留低中高情景，先核新目标承接。
+
+适用资料见[专项依据与限制](references/evidence-20261230.md)。
+
 ## 何时使用
 
 - 广泛/词组/自动活动出现出单搜索词
@@ -59,4 +65,3 @@ description: "Migrate proven Amazon customer search terms from broad, phrase, or
 - 数据范围、采集时间、定义、证据状态、限制和待批准动作
 
 详细台账与质量门见 [references/playbook.md](references/playbook.md)。
-

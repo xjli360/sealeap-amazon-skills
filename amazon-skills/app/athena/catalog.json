@@ -2,7 +2,7 @@
   "schema_version": 2,
   "collection": "athena",
   "mythology_name": "雅典娜",
-  "updated_at": "2026-09-15",
+  "updated_at": "2026-12-30",
   "validation_scope": "offline consolidation, package and local-search checks; no live provider verification",
   "entrypoint_count": 39,
   "business_entrypoint_count": 38,
@@ -6134,7 +6134,7 @@
     {
       "name": "sealeap-athena-commerce-product-video",
       "title": "商品视频素材、生成与核验",
-      "description": "取得已授权的视频素材，制作商品视频分镜、单场景或多场景内容并核验输出。区分素材获取、内容准备和实际模型生成的能力与费用。",
+      "description": "为已授权的商品素材制作视频分镜、单场景或多场景方案并核验输出。用于素材获取、生成与 Amazon 商品视频审核和展示验收，分别核对权限及费用。",
       "category": "任务工作流",
       "path": "sealeap-athena-commerce-product-video",
       "mode": "composite",

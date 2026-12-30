@@ -11,6 +11,10 @@ description: "Decide when a full return, partial refund, returnless resolution, 
 
 先确认订单类型和当前可用方案，再比较客户结果、逆向物流、残值、欺诈风险与合规成本，形成有阈值的退款决策。
 
+## 对应情景
+
+处理**跨境自配送退货的三种时限**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
 ## 何时使用
 
 - 退回商品残值低、运输或处理成本高

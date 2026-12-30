@@ -15,6 +15,10 @@ description: Design Amazon Ads for legitimate parent-child variations by selecti
 - 需要确定主推子体和非主推子体的投放强度。
 - 不同变体在同一关键词下互相抢量。
 
+## 对应情景
+
+处理**同父体商品定向的内部替代测算**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
 ## 开始前要拿到
 
 - 父子关系、变体主题、各子 ASIN 属性、价格、库存和利润。

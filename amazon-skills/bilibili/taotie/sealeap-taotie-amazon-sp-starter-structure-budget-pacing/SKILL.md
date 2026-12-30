@@ -1,13 +1,13 @@
 ---
 name: sealeap-taotie-amazon-sp-starter-structure-budget-pacing
-description: "Set up the first Sponsored Products structure for a listing—one auto and one manual campaign, hero variation only, daily budget sized to run all day, default bid tuned so spend tracks budget—then read impressions, clicks, CTR, spend and ACOS together with organic uplift to decide the next adjustment. Console labels follow the current Ads interface. Use for 新品广告怎么开、自动手动各开一组、变体要不要都推、日预算多少合适、预算一早花完、默认竞价怎么调、曝光高点击低、不符合条件状态、ACOS 要不要算自然单. Do not use for bulk bid rules, SB or SD campaigns, or executing changes without an approved change table."
+description: "设计 Amazon 新品 SP 自动和手动探索方案，核实变体、预算耗尽时段与留存贡献。用于日预算过早花完、曝光和点击不足、是否追加预算等判断。"
 ---
 
 # Amazon SP 广告起步结构与预算节奏校准
 
 ## 目标
 
-Set up the first Sponsored Products structure for a listing—one auto and one manual campaign, hero variation only, daily budget sized to run all day, default bid tuned so spend tracks budget—then read impressions, clicks, CTR, spend and ACOS together with organic uplift to decide the next adjustment. Console labels follow the current Ads interface.
+设计 Amazon 新品 SP 自动和手动探索方案，核实变体、预算耗尽时段与留存贡献。用于日预算过早花完、曝光和点击不足、是否追加预算等判断。
 
 ## 不可妥协的边界
 
@@ -17,9 +17,13 @@ Set up the first Sponsored Products structure for a listing—one auto and one m
 - 一次实验只改变一个主要变量，并记录基线、样本、成功、停止和回退条件。
 - 不得复制来源材料或竞品表达；输出必须按当前任务重新组织并可由现有证据支撑。
 - 「出价高不等于排名高，广告有质量分」「广告不能挽救产品力」是来源对平台机制的解释，属待验证假设，只能用账户内的 CTR 与转化数据观察。
-- 来源举例的预算、出价与 ACOS 数字为经验值，以当前建议竞价区间、毛利与盈亏平衡 ACOS 校准。
+- 用实际贡献、资金承受能力和目标时段约束预算。建议竞价只作竞争环境参考。
 - 把自然单纳入 ACOS 判断需要固定归因窗口与基线对照，否则会高估广告效果；建议与总 ACOS（TACOS）并列记录。
 - 控制台菜单、匹配类型说明与报表列名以当前广告界面为准，来源截图时代的名称可能已变更。
+
+## 对应情景
+
+处理**预算提前耗尽的增量贡献检验**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
 
 ## 先判断任务模式
 
@@ -43,12 +47,12 @@ Set up the first Sponsored Products structure for a listing—one auto and one m
 
 先读取 [references/playbook.md](references/playbook.md)，确认该方法适用于当前对象。按以下顺序执行：
 
-1. 确认可投放前提：SKU 有购物车且 FBA 有货，状态显示「不符合条件」时先查库存与购物车，不调广告参数；报表视图把所有列（曝光、点击、CTR、花费、CPC、订单、销售额、ACOS）全部勾选显示。
-2. 自动与手动各建一组：自动组可放多个同型号不同款式的 SKU 轮流曝光以找出热销款；手动组只推最可能成交的一个变体（尺码/颜色），避免多个变体各自出价互相抢位。
-3. 日预算按「能跑满全天」定：预算过小会在数小时内耗尽后停止曝光；默认竞价从当前建议区间中位附近起步，隔日看消耗，出价偏低则预算花不完、偏高则提前耗尽，反复微调到日消耗接近预算。
-4. 先读三列：曝光足够但 CTR 低于同类目经验值时检查主图、价格与关键词意图错配；曝光不足时看出价或相关性；点击多但订单少时看评价数量与详情页转化；每次只改一个变量。
-5. 看 ACOS 时把广告带来的自然单增长纳入判断（广告花费 ÷（广告销售额 + 归因期内的自然销售增量）），不以单一 ACOS 越低越好为目标；变体互购会计入广告销售额，读数时注意。
-6. 自动组找到订单集中的款式后，把该款作为引流 SKU 加库存或小幅让利，并在手动组用词组或精准投放承接；手动组每周按词调整出价，无效词降价或暂停，有效词加价并记录。
+1. 确认目标变体、报价资格、库存与购买路径。不可售时不靠增加竞价补曝光。保留同窗广告消耗、点击、归因订单和实际留存订单。
+2. 按购买任务规划自动探索和手动承接。主推与对照变体单独标记，避免多组活动反复覆盖同一意图而无法看清消耗来源。
+3. 先以可承受的点击成本与试错金额限制竞价和预算，再看高价值时段的覆盖。比较提前耗尽的词、时段及后续需求，不能把预算利用率作为收益目标。
+4. 曝光、点击和成交分别定位。区分投放资格、匹配、首图报价、搜索意图与缺货。低点击率也需可比流量和位置作为参照。
+5. 广告 ACOS 用广告归因销售额，整体投产另列。比较同窗留存订单带来的广告前贡献和额外广告支出，不将自然订单全部归因于广告。
+6. 将搜索词迁移、调整竞价与改变总预算分开试。保留发现流量和实际承接证据，到达观察期后复核净贡献。
 7. 输出待批准变更表并设置回读：下次复盘先比较日消耗、CTR 与订单是否按预期变化，再决定第二轮调整。
 
 最后做数据充分性检查，并把结论分成 `FACT / ESTIMATE / HYPOTHESIS / UNKNOWN`。若关键证据不足，状态写 `HOLD`。

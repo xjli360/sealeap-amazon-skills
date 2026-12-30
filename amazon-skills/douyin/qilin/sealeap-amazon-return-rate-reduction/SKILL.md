@@ -15,6 +15,14 @@ description: Reduce avoidable Amazon returns through root-cause analysis, accura
 - 大件商品因小配件损坏整单退回。
 - 评估电话、视频、说明书或 AI 客服。
 
+## 对应情景
+
+处理**选品时倒推可承受的退货率**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
+- **节日投放的跨月退货与留存贡献**　将节后退件按原销售周回配，另留退款发生月。拆出已冲减和未入账的处理成本。订单无法精确关联到广告时只按 SKU 批次作敏感性分析。
+
+相关核查范围也列在[专项依据](references/operations-20261230.md)中。
+
 ## 开始前要拿到
 
 - 退货原因、退款、客户联系主题、差评主题和批次质量数据。
